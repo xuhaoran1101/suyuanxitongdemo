@@ -1,0 +1,32 @@
+[
+  {
+    "id": "DZ-20261210-BMGI3T",
+    "danzhengBianhao": "DZ-20261210-BMGI3T",
+    "suyuanMa": "FTP-2026-0001",
+    "shangpinMingcheng": "澳洲进口成人奶粉",
+    "danzhengLeixing": "yuandiZheng",
+    "danzhengMingcheng": "原产地证明（澳洲进口奶粉）",
+    "juese": "haiguan",
+    "didian": "海口综合保税区查验场",
+    "yuanshiMing": "原产地证明-澳洲奶粉.txt",
+    "wenjianMing": "1796910190526-原产地证明-澳洲奶粉.txt",
+    "wenjianDaxiao": 271,
+    "danzhengHash": "749d5866001660329a55b9797737219a4a75e9811fcdbeafaadd9a995c553727",
+    "wenjianZhaiyao": "749d5866001660329a55b9797737219a4a75e9811fcdbeafaadd9a995c553727",
+    "qianming": {
+      "suanfa": "Ed25519-SHA256",
+      "zhaiyao": "b4ca95b7b9085946b010b4b911475828f8cd0daa18a54615a7fca230c8458189",
+      "qianmingZhi": "mN1uneyLzCrNFrXY53K3hQUeSCgRbgZWYoJCASQH/wRjmuIlEb1v71sV7x2BvDfuGH1YsBaZmgeiM+ytKV4YBQ==",
+      "gongyao": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAji+LG2/514uNsepDV6SFE1JlHNijvsBb+8a2jz1YguY=\n-----END PUBLIC KEY-----\n",
+      "qianmingRen": "haiguan",
+      "qianmingShijian": "2026-12-10T13:43:10.538Z"
+    },
+    "chuangjianShijian": "2026/12/10 21:43:10",
+    "shangLian": {
+      "index": 8,
+      "hash": "0008093a37c22337aad54e897444ceed08aec9be0ebd9cc691cd0e3872627ed1",
+      "jiedian": "haiguan",
+      "shijian": "2026/12/10 21:43:10"
+    }
+  }
+]
